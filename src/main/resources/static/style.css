@@ -1,0 +1,92 @@
+* { box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #222;
+}
+header {
+  background: #0f6f5c;
+  color: white;
+  padding: 18px 24px;
+}
+header h1 { margin: 0; font-size: 22px; }
+nav {
+  display: flex;
+  background: white;
+  border-bottom: 2px solid #e0e0e0;
+}
+.tab-btn {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+}
+.tab-btn.active {
+  color: #0f6f5c;
+  border-bottom: 3px solid #0f6f5c;
+}
+main { padding: 24px; max-width: 1000px; margin: 0 auto; }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+form input, form select, form textarea {
+  flex: 1;
+  min-width: 150px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+form textarea { min-height: 40px; flex-basis: 100%; }
+form button {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 5px;
+  background: #0f6f5c;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+form button#patientCancel, form button#doctorCancel, form button#appointmentCancel {
+  background: #999;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+th { background: #eef5f3; color: #0f6f5c; }
+button.edit-btn, button.delete-btn {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  font-size: 12px;
+}
+button.edit-btn { background: #2b7de9; }
+button.delete-btn { background: #d9534f; }
